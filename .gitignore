@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Generated Files
+backup/
+logs/
+reports/
+
+# OS Files
+.DS_Store
+Thumbs.db
